@@ -1,0 +1,31 @@
+{
+  "name": "google-search-console-mcp-server",
+  "version": "1.1.0",
+  "private": true,
+  "description": "Read Search Console queries, clicks and positions, and inspect URLs for indexing.",
+  "homepage": "https://www.sprites.ai/mcp/seo",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sprites-ai/google-search-console-mcp-server.git"
+  },
+  "license": "MIT",
+  "author": "Sprites (https://www.sprites.ai)",
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "sprites"
+  ],
+  "bin": {
+    "google-search-console-mcp-server": "bin/server.js"
+  },
+  "files": [
+    "bin"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "mcp-remote": "0.16.7"
+  }
+}

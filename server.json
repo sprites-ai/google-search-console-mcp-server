@@ -1,10 +1,16 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "ai.sprites/google-search-console",
-  "title": "Google Search Console by Sprites",
-  "description": "Google Search Console for AI agents: queries, positions, and SEO pages drafted for approval.",
-  "version": "1.0.0",
+  "name": "ai.sprites/search-console",
+  "title": "Search Console (Sprites)",
+  "description": "Read Search Console queries, clicks and positions, and inspect URLs for indexing.",
+  "version": "1.1.0",
   "websiteUrl": "https://www.sprites.ai/mcp/seo",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.sprites.ai/mcp"
+    }
+  ],
   "repository": {
     "url": "https://github.com/sprites-ai/google-search-console-mcp-server",
     "source": "github"
@@ -18,10 +24,15 @@
       ]
     }
   ],
-  "remotes": [
+  "packages": [
     {
-      "type": "streamable-http",
-      "url": "https://mcp.sprites.ai/mcp"
+      "registryType": "mcpb",
+      "identifier": "https://github.com/sprites-ai/google-search-console-mcp-server/releases/download/v1.1.0/google-search-console-mcp-server-1.1.0.mcpb",
+      "version": "1.1.0",
+      "fileSha256": "15f7061befc7fc6f1edb836f337bff4ee5843fd4c23502c7622cdb07bcbfa7b5",
+      "transport": {
+        "type": "stdio"
+      }
     }
   ]
 }
